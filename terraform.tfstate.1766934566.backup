@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "terraform_version": "1.13.2",
+  "serial": 141,
+  "lineage": "c5f76e0e-fc34-531b-2499-9d1cf76fc734",
+  "outputs": {},
+  "resources": [
+    {
+      "module": "module.networking",
+      "mode": "managed",
+      "type": "aws_vpc",
+      "name": "dev_proj_1_vpc_eu_west_1",
+      "provider": "provider[\"registry.terraform.io/hashicorp/aws\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "arn": "arn:aws:ec2:eu-west-1:620649639530:vpc/vpc-0e40f7c4a169c91d6",
+            "assign_generated_ipv6_cidr_block": false,
+            "cidr_block": "11.0.0.0/16",
+            "default_network_acl_id": "acl-00dedddd868c3f504",
+            "default_route_table_id": "rtb-0403bdf7277bb3948",
+            "default_security_group_id": "sg-0d01f3e2efd38af6f",
+            "dhcp_options_id": "dopt-0c19b820ae73f10c3",
+            "enable_dns_hostnames": false,
+            "enable_dns_support": true,
+            "enable_network_address_usage_metrics": false,
+            "id": "vpc-0e40f7c4a169c91d6",
+            "instance_tenancy": "default",
+            "ipv4_ipam_pool_id": null,
+            "ipv4_netmask_length": null,
+            "ipv6_association_id": "",
+            "ipv6_cidr_block": "",
+            "ipv6_cidr_block_network_border_group": "",
+            "ipv6_ipam_pool_id": "",
+            "ipv6_netmask_length": 0,
+            "main_route_table_id": "rtb-0403bdf7277bb3948",
+            "owner_id": "620649639530",
+            "region": "eu-west-1",
+            "tags": {
+              "Name": "dev_project_1_eu_west_1"
+            },
+            "tags_all": {
+              "Name": "dev_project_1_eu_west_1"
+            }
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "identity": {
+            "account_id": "620649639530",
+            "id": "vpc-0e40f7c4a169c91d6",
+            "region": "eu-west-1"
+          },
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjEifQ=="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}
